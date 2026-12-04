@@ -102,8 +102,8 @@
                     <imageManagement>
                         <image>
                             <repository>${dockerHubPublic}/cafapi/opensuse-jdk17</repository>
-                            <tag>7.0.6</tag>
-                            <digest>sha256:d4a11c81021f686bd9b03d3f4e4e21c0e79751f03ec6c2f7ed140b0a2f716e1e</digest>
+                            <tag>7.0.7</tag>
+                            <digest>sha256:ed0b75449ecb73b829773d769c627644e160dec4c6c15e4cb9b8dfd8427ff78f</digest>
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/library/maven</repository>
@@ -112,8 +112,8 @@
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/cafapi/opensuse-jdk21</repository>
-                            <tag>7.0.6</tag>
-                            <digest>sha256:132e2ee3d9d70ab9c3431ef812660f642c02443a6b8cce4ccb3d08d2ccc712bf</digest>
+                            <tag>7.0.7</tag>
+                            <digest>sha256:ec9e2029dfc3a422129b442fab927e8789290f518f4a321f8b486b9e570ff061</digest>
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/library/maven</repository>
@@ -122,8 +122,8 @@
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/cafapi/opensuse-jdk25</repository>
-                            <tag>7.0.6</tag>
-                            <digest>sha256:c862a8315abe2234df51dc12d3f34b695238af617922183ca7b85d2b6543003c</digest>
+                            <tag>7.0.7</tag>
+                            <digest>sha256:7818da8a5bf3259aff8b5a9d1234d867b3063c932a493225e7772054389bdd30</digest>
                         </image>
                         <image>
                             <repository>${dockerHubPublic}/library/maven</repository>
